@@ -1,2 +1,2 @@
 # whoami
-Test docker-compose.yml
+Test repo with simple docker-compose.yml 
