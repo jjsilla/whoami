@@ -6,3 +6,9 @@ services:
     image: traefik/whoami
     ports:
       - "8080:80"
+services:
+  app:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASS}
